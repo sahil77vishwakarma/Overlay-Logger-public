@@ -4,6 +4,18 @@ An in-app Android logger overlay library. See your logs directly on the device s
 
 ---
 
+## Screenshots
+
+| LOGS — Live stream | LOGS — Network expanded |
+|---|---|
+| ![Logs tab showing live log stream with level filter chips and color-coded entries](assets/screenshots/screenshot1.png) | ![Logs tab with an expanded network entry showing full response headers and body](assets/screenshots/screenshot2.png) |
+
+| INSPECT — SharedPreferences | MEMORY — Profiler graph |
+|---|---|
+| ![Inspect tab showing SharedPreferences key-value pairs across two pref files](assets/screenshots/screenshot3.png) | ![Memory tab showing real-time Java and Native heap graph over 60-second rolling window](assets/screenshots/screenshot4.png) |
+
+---
+
 ## Features
 
 **Logging**
